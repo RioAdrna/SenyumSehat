@@ -169,7 +169,7 @@ export default function VideoPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
             <div className="space-y-1.5">
               <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-[#EA9DAE]/30 text-[#45151B]">
-                Video Utama • 02:15
+                Video Utama • 03:29
               </span>
               <h2 className="text-lg sm:text-xl font-extrabold text-[#45151B]">
                 Cara Menyikat Gigi

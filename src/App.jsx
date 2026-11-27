@@ -202,7 +202,7 @@ export default function App() {
           <div className="w-full lg:w-96 flex justify-center">
             <div className="relative w-64 h-64 sm:w-80 sm:h-80 bg-[#FFF3F5] rounded-3xl p-5 border-4 border-[#FDE5EA] flex items-center justify-center shadow-inner group">
               <div className="w-full h-full rounded-2xl overflow-hidden flex items-center justify-center bg-white shadow-sm p-2 transition group-hover:scale-105 duration-300">
-                <img src="./images/card-bass.jpg" alt="Maskot Senyum Sehat" className="w-full h-full object-contain" />
+                <img src="./images/hero-dashboard.png" alt="Maskot Senyum Sehat" className="w-full h-full object-contain" />
               </div>
             </div>
           </div>
