@@ -67,7 +67,7 @@ export default function MateriPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
           
           {/* Logo Kiri */}
-          <a href="index.html" className="flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl tracking-tight text-[#45151B] hover:opacity-90 transition">
+          <a href="./" className="flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl tracking-tight text-[#45151B] hover:opacity-90 transition">
             <div className="w-9 h-9 rounded-2xl bg-[#EA9DAE] flex items-center justify-center text-[#45151B] shadow-sm flex-shrink-0"><svg className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M7 2c-2.8 0-5 2.2-5 5 0 2.2 1.3 4.1 3.2 4.8.4 2.8 1.8 7.2 3.8 10.2.6.9 1.9 1.1 2.8.5.3-.2.6-.5.7-.9 1-2.9 2-7.2 2-7.6 0 .4 1 4.7 2 7.6.3.8 1.1 1.3 2 1.1.5-.1 1-.4 1.3-.9 2-3 3.4-7.4 3.8-10.2 1.9-.7 3.2-2.6 3.2-4.8 0-2.8-2.2-5-5-5-2.2 0-3.6 1.4-4.8 2.6C12.8 3.5 11.5 2 7 2z" /></svg></div>
             <span>Senyum<span className="text-[#C74E51]">Sehat</span></span>
           </a>
@@ -75,7 +75,7 @@ export default function MateriPage() {
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-1 sm:gap-2">
             <a 
-              href="index.html" 
+              href="./" 
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition"
             >
               Beranda
@@ -87,13 +87,13 @@ export default function MateriPage() {
               Materi Edukasi
             </button>
             <a 
-              href="video.html" 
+              href="video" 
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition"
             >
               Video
             </a>
             <a 
-              href="quiz.html" 
+              href="quiz" 
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition"
             >
               Quiz
@@ -141,16 +141,16 @@ export default function MateriPage() {
 
         {/* Mobile Dropdown Menu */}
         <div className={`md:hidden grid transition-all duration-300 ease-out ${mobileMenuOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0 pointer-events-none'}`}><div className="overflow-hidden"><div className="bg-white/95 border-b border-[#F5E6E1] px-4 py-3 space-y-2 shadow-lg">
-            <a href="index.html" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
+            <a href="./" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
               Beranda
             </a>
             <button onClick={() => { closeDetail(); setMobileMenuOpen(false); }} className="w-full text-left px-4 py-2 rounded-xl text-sm font-bold text-[#45151B] bg-[#EA9DAE]/40">
               Materi Edukasi
             </button>
-            <a href="video.html" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
+            <a href="video" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
               Video
             </a>
-            <a href="quiz.html" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
+            <a href="quiz" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
               Quiz
             </a>
           </div></div></div>
@@ -694,7 +694,7 @@ export default function MateriPage() {
               <span>Materi Sebelumnya</span>
             </button>
             <a 
-              href="video.html"
+              href="video"
               className="inline-flex items-center gap-2 px-5 sm:px-6 py-2.5 rounded-2xl bg-[#EA9DAE] text-[#45151B] text-xs sm:text-sm font-bold hover:bg-[#e48da0] shadow-sm transition active:scale-95"
             >
               <span>Lanjut ke Video</span>
@@ -727,10 +727,10 @@ export default function MateriPage() {
             <div className="md:col-span-3 space-y-3">
               <h4 className="text-xs uppercase tracking-wider font-bold text-[#FBDE9C]">Menu Belajar</h4>
               <ul className="flex flex-wrap md:flex-col gap-3 text-xs sm:text-sm text-pink-100/80">
-                <li><a href="index.html" className="hover:text-[#FBDE9C] transition">Beranda</a></li>
+                <li><a href="./" className="hover:text-[#FBDE9C] transition">Beranda</a></li>
                 <li><button onClick={closeDetail} className="hover:text-[#FBDE9C] transition text-left">Materi Edukasi</button></li>
-                <li><a href="video.html" className="hover:text-[#FBDE9C] transition">Video</a></li>
-                <li><a href="quiz.html" className="hover:text-[#FBDE9C] transition">Quiz</a></li>
+                <li><a href="video" className="hover:text-[#FBDE9C] transition">Video</a></li>
+                <li><a href="quiz" className="hover:text-[#FBDE9C] transition">Quiz</a></li>
               </ul>
             </div>
 
@@ -757,6 +757,7 @@ export default function MateriPage() {
     </div>
   );
 }
+
 
 
 

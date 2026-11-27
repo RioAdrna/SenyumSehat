@@ -87,7 +87,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
           
           {/* Logo Brand */}
-          <a href="index.html" className="flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl tracking-tight text-[#45151B] hover:opacity-90 transition">
+          <a href="./" className="flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl tracking-tight text-[#45151B] hover:opacity-90 transition">
             <div className="w-9 h-9 rounded-2xl bg-[#EA9DAE] flex items-center justify-center text-[#45151B] shadow-sm flex-shrink-0"><svg className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M7 2c-2.8 0-5 2.2-5 5 0 2.2 1.3 4.1 3.2 4.8.4 2.8 1.8 7.2 3.8 10.2.6.9 1.9 1.1 2.8.5.3-.2.6-.5.7-.9 1-2.9 2-7.2 2-7.6 0 .4 1 4.7 2 7.6.3.8 1.1 1.3 2 1.1.5-.1 1-.4 1.3-.9 2-3 3.4-7.4 3.8-10.2 1.9-.7 3.2-2.6 3.2-4.8 0-2.8-2.2-5-5-5-2.2 0-3.6 1.4-4.8 2.6C12.8 3.5 11.5 2 7 2z" /></svg></div>
             <span>Senyum<span className="text-[#C74E51]">Sehat</span></span>
           </a>
@@ -95,25 +95,25 @@ export default function App() {
           {/* Desktop Navigation Links */}
           <nav className="hidden md:flex items-center gap-1 sm:gap-2">
             <a 
-              href="index.html" 
+              href="./" 
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#45151B] bg-[#EA9DAE] shadow-sm transition"
             >
               Beranda
             </a>
             <a 
-              href="materi.html" 
+              href="materi" 
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition"
             >
               Materi Edukasi
             </a>
             <a 
-              href="video.html" 
+              href="video" 
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition"
             >
               Video
             </a>
             <a 
-              href="quiz.html"
+              href="quiz"
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition"
             >
               Quiz
@@ -123,7 +123,7 @@ export default function App() {
           {/* Edukasi Gigi Pill */}
           <div className="hidden sm:block">
             <a 
-              href="materi.html"
+              href="materi"
               className="flex items-center gap-2 px-3.5 sm:px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-[#FBDE9C]/80 text-[#45151B] hover:bg-[#FBDE9C] border border-amber-300/40 shadow-sm transition active:scale-95"
             >
               <Heart className="w-4 h-4 fill-current text-[#C74E51]" />
@@ -144,17 +144,17 @@ export default function App() {
 
         {/* Mobile Dropdown */}
         <div className={`md:hidden grid transition-all duration-300 ease-out ${mobileMenuOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0 pointer-events-none'}`}><div className="overflow-hidden"><div className="bg-white/95 border-b border-[#F5E6E1] px-4 py-3 space-y-2 shadow-lg">
-            <a href="index.html" className="block px-4 py-2 rounded-xl text-sm font-bold text-[#45151B] bg-[#EA9DAE]/40">
+            <a href="./" className="block px-4 py-2 rounded-xl text-sm font-bold text-[#45151B] bg-[#EA9DAE]/40">
               Beranda
             </a>
-            <a href="materi.html" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
+            <a href="materi" className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
               Materi Edukasi
             </a>
-            <a href="video.html" onClick={() => setMobileMenuOpen(false)} className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
+            <a href="video" onClick={() => setMobileMenuOpen(false)} className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]">
               Video
             </a>
             <a 
-              href="quiz.html"
+              href="quiz"
               onClick={() => setMobileMenuOpen(false)} 
               className="block px-4 py-2 rounded-xl text-sm font-medium text-[#45151B] hover:bg-[#FFF9F6]"
             >
@@ -184,14 +184,14 @@ export default function App() {
             
             <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
               <a 
-                href="materi.html?detail=1" 
+                href="materi?detail=1" 
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl text-sm font-bold bg-[#EA9DAE] text-[#45151B] hover:bg-[#e48da0] shadow-sm hover:shadow transition transform active:scale-95"
               >
                 <span>Mulai Belajar</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a 
-                href="materi.html" 
+                href="materi" 
                 className="px-6 py-3 rounded-2xl text-sm font-bold bg-white text-[#45151B] border border-[#E5D5D0] hover:bg-[#FDF8F6] hover:border-[#EA9DAE] shadow-sm transition"
               >
                 Lihat Materi
@@ -234,7 +234,7 @@ export default function App() {
                 </div>
               </div>
               <a 
-                href="materi.html?detail=1" 
+                href="materi?detail=1" 
                 className="mt-5 w-full flex items-center justify-between pt-3 border-t border-[#F5E8E4] text-xs font-bold text-[#45151B] hover:text-[#C74E51] group transition"
               >
                 <span>Pelajari langkahnya</span>
@@ -259,7 +259,7 @@ export default function App() {
                 </div>
               </div>
               <a 
-                href="materi.html?detail=2" 
+                href="materi?detail=2" 
                 className="mt-5 w-full flex items-center justify-between pt-3 border-t border-[#F5E8E4] text-xs font-bold text-[#45151B] hover:text-[#C74E51] group transition"
               >
                 <span>Pelajari kebiasaannya</span>
@@ -284,7 +284,7 @@ export default function App() {
                 </div>
               </div>
               <a 
-                href="materi.html?detail=3" 
+                href="materi?detail=3" 
                 className="mt-5 w-full flex items-center justify-between pt-3 border-t border-[#F5E8E4] text-xs font-bold text-[#45151B] hover:text-[#C74E51] group transition"
               >
                 <span>Pahami alasannya</span>
@@ -312,7 +312,7 @@ export default function App() {
               </div>
             </div>
             <a 
-              href="video.html"
+              href="video"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-[#F99256] text-white hover:bg-[#E87E3F] shadow-sm transition active:scale-95"
             >
               <PlayCircle className="w-4 h-4" />
@@ -333,7 +333,7 @@ export default function App() {
               </div>
             </div>
             <a 
-              href="quiz.html"
+              href="quiz"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-[#EA9DAE] text-[#45151B] hover:bg-[#e48da0] shadow-sm transition active:scale-95"
             >
               <Award className="w-4 h-4 text-[#45151B]" />
@@ -365,10 +365,10 @@ export default function App() {
             <div className="md:col-span-3 space-y-3">
               <h4 className="text-xs uppercase tracking-wider font-bold text-[#FBDE9C]">Menu Belajar</h4>
               <ul className="flex flex-wrap md:flex-col gap-3 text-xs sm:text-sm text-pink-100/80">
-                <li><a href="index.html" className="hover:text-[#FBDE9C] transition">Beranda</a></li>
-                <li><a href="materi.html" className="hover:text-[#FBDE9C] transition">Materi Edukasi</a></li>
-                <li><a href="video.html" className="hover:text-[#FBDE9C] transition">Video</a></li>
-                <li><a href="quiz.html" className="hover:text-[#FBDE9C] transition">Quiz</a></li>
+                <li><a href="./" className="hover:text-[#FBDE9C] transition">Beranda</a></li>
+                <li><a href="materi" className="hover:text-[#FBDE9C] transition">Materi Edukasi</a></li>
+                <li><a href="video" className="hover:text-[#FBDE9C] transition">Video</a></li>
+                <li><a href="quiz" className="hover:text-[#FBDE9C] transition">Quiz</a></li>
               </ul>
             </div>
 
@@ -503,6 +503,7 @@ export default function App() {
     </div>
   );
 }
+
 
 
 

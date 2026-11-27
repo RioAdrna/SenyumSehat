@@ -290,7 +290,7 @@ export default function QuizPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-2">
           {/* Logo */}
           <a
-            href="index.html"
+            href="./"
             className="flex items-center gap-2 sm:gap-2.5 font-extrabold text-lg sm:text-2xl tracking-tight text-[#45151B] hover:opacity-90 transition-all duration-200"
           >
             <div className="w-9 h-9 rounded-2xl bg-[#EA9DAE] flex items-center justify-center text-[#45151B] shadow-sm flex-shrink-0"><svg className="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M7 2c-2.8 0-5 2.2-5 5 0 2.2 1.3 4.1 3.2 4.8.4 2.8 1.8 7.2 3.8 10.2.6.9 1.9 1.1 2.8.5.3-.2.6-.5.7-.9 1-2.9 2-7.2 2-7.6 0 .4 1 4.7 2 7.6.3.8 1.1 1.3 2 1.1.5-.1 1-.4 1.3-.9 2-3 3.4-7.4 3.8-10.2 1.9-.7 3.2-2.6 3.2-4.8 0-2.8-2.2-5-5-5-2.2 0-3.6 1.4-4.8 2.6C12.8 3.5 11.5 2 7 2z" /></svg></div>
@@ -302,25 +302,25 @@ export default function QuizPage() {
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-1 sm:gap-2">
             <a
-              href="index.html"
+              href="./"
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition-all duration-200"
             >
               Beranda
             </a>
             <a
-              href="materi.html"
+              href="materi"
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition-all duration-200"
             >
               Materi Edukasi
             </a>
             <a
-              href="video.html"
+              href="video"
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-medium text-[#45151B]/80 hover:text-[#45151B] hover:bg-white/60 transition-all duration-200"
             >
               Video
             </a>
             <a
-              href="quiz.html"
+              href="quiz"
               className="px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-semibold text-[#45151B] bg-[#EA9DAE] shadow-sm transition-all duration-200"
             >
               Quiz
@@ -350,25 +350,25 @@ export default function QuizPage() {
         {/* Mobile Dropdown */}
         <div className={`md:hidden grid transition-all duration-300 ease-out ${mobileMenuOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0 pointer-events-none'}`}><div className="overflow-hidden"><div className="bg-white/95 border-b border-[#F5E6E1] px-4 py-3 space-y-1.5 shadow-lg">
             <a
-              href="index.html"
+              href="./"
               className="block px-4 py-2.5 rounded-xl text-sm font-medium text-[#45151B]/80 hover:bg-[#FFF9F6] transition-colors"
             >
               Beranda
             </a>
             <a
-              href="materi.html"
+              href="materi"
               className="block px-4 py-2.5 rounded-xl text-sm font-medium text-[#45151B]/80 hover:bg-[#FFF9F6] transition-colors"
             >
               Materi Edukasi
             </a>
             <a
-              href="video.html"
+              href="video"
               className="block px-4 py-2.5 rounded-xl text-sm font-medium text-[#45151B]/80 hover:bg-[#FFF9F6] transition-colors"
             >
               Video
             </a>
             <a
-              href="quiz.html"
+              href="quiz"
               className="block px-4 py-2.5 rounded-xl text-sm font-semibold bg-[#EA9DAE]/40 text-[#45151B]"
             >
               Quiz
@@ -542,7 +542,7 @@ export default function QuizPage() {
                 <span>Ulangi Quiz</span>
               </button>
               <a
-                href="index.html"
+                href="./"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#EA9DAE] hover:bg-[#e48da0] text-xs sm:text-sm font-bold text-[#45151B] shadow-sm transition-all duration-200 active:scale-95"
               >
                 <span>Kembali ke Beranda</span>
@@ -577,22 +577,22 @@ export default function QuizPage() {
               </h4>
               <ul className="flex flex-wrap md:flex-col gap-3 text-xs sm:text-sm text-pink-100/80">
                 <li>
-                  <a href="index.html" className="hover:text-[#FBDE9C] transition">
+                  <a href="./" className="hover:text-[#FBDE9C] transition">
                     Beranda
                   </a>
                 </li>
                 <li>
-                  <a href="materi.html" className="hover:text-[#FBDE9C] transition">
+                  <a href="materi" className="hover:text-[#FBDE9C] transition">
                     Materi Edukasi
                   </a>
                 </li>
                 <li>
-                  <a href="video.html" className="hover:text-[#FBDE9C] transition">
+                  <a href="video" className="hover:text-[#FBDE9C] transition">
                     Video
                   </a>
                 </li>
                 <li>
-                  <a href="quiz.html" className="hover:text-[#FBDE9C] transition">
+                  <a href="quiz" className="hover:text-[#FBDE9C] transition">
                     Quiz
                   </a>
                 </li>
@@ -622,6 +622,7 @@ export default function QuizPage() {
     </div>
   );
 }
+
 
 
 
