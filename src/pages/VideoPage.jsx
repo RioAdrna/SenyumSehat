@@ -149,7 +149,7 @@ export default function VideoPage() {
               <div className="w-full h-full bg-[#FCF7F4] relative">
                 <iframe
                   className="absolute inset-0 w-full h-full"
-                  src="https://www.youtube.com/embed/hDZXSMU2lAk?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=id&hl=id"
+                  src="https://www.youtube.com/embed/7kGXQDwT6IA?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=id&hl=id"
                   title="Video Animasi Cara Menyikat Gigi"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
@@ -169,7 +169,7 @@ export default function VideoPage() {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
             <div className="space-y-1.5">
               <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold bg-[#EA9DAE]/30 text-[#45151B]">
-                Video Utama • 03:29
+                Video Utama • 01:13
               </span>
               <h2 className="text-lg sm:text-xl font-extrabold text-[#45151B]">
                 Cara Menyikat Gigi
